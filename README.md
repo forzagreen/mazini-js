@@ -1,6 +1,7 @@
 # mazini
 
 [![npm](https://img.shields.io/npm/v/mazini)](https://www.npmjs.com/package/mazini)
+[![npm downloads](https://img.shields.io/npm/dm/mazini)](https://www.npmjs.com/package/mazini)
 [![jsDelivr](https://img.shields.io/jsdelivr/npm/hm/mazini)](https://www.jsdelivr.com/package/npm/mazini)
 [![CI](https://github.com/forzagreen/mazini-js/actions/workflows/ci.yml/badge.svg)](https://github.com/forzagreen/mazini-js/actions/workflows/ci.yml)
 
